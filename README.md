@@ -1,16 +1,19 @@
-## Hi there 👋
+<img align="left" img width="447" height="640" alt="image" src="https://github.com/user-attachments/assets/2c3e52e0-086c-406b-9ba5-cc0c21149872" />
 
-<!--
-**proverboy/proverboy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+  
+<div align="center">
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<div align="center">
+  
+### ㅤㅤㅤATTICUS OR ANY NAME I USE. ㅤ ㅤ ㅤ ㅤㅤㅤ ㅤ i seriously do not care which ㅤ ㅤㅤㅤ ㅤone you use for me okayㅤㅤ
+ 
+### ㅤ  ㅤ ㅤ  ㅤlook at my LINKS they haveㅤㅤㅤㅤ very important information
+
+### ㅤ ㅤㅤ github mainly for PONYTOWN.  ㅤㅤㅤㅤ ㅤㅤㅤOfftab a lot, freq disconnect/slowㅤㅤㅤㅤ responses.
+
+
+
+
+  
+  <img width="338" height="501" alt="image" src="https://github.com/user-attachments/assets/32faa4f8-1211-4619-9ff7-7d9a2f999c7e" />
