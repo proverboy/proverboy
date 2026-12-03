@@ -10,7 +10,7 @@
  
 ### ㅤㅤㅤ ㅤ  look at my LINKS they have ㅤㅤ ㅤㅤㅤ very important informationㅤㅤ
 
-### ㅤ ㅤㅤ github mainly for PONYTOWN.  ㅤㅤㅤㅤ ㅤㅤOfftab a lot, freq disconnect/slowㅤㅤㅤㅤ responses.
+### ㅤ ㅤㅤ github mainly for PONYTOWN.  ㅤㅤㅤㅤ ㅤㅤOfftab a lot, freq disconnect/slowㅤㅤㅤ responses.
 
 
 
