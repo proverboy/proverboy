@@ -8,7 +8,7 @@
   
 ### ㅤㅤㅤATTICUS OR ANY NAME I USE. ㅤ ㅤ ㅤ ㅤㅤ ㅤ i seriously do not care which ㅤ ㅤㅤㅤ ㅤone you use for me okayㅤㅤ
  
-### ㅤㅤㅤ   look at my LINKS they haveㅤㅤㅤ very important information
+### ㅤㅤㅤ   look at my LINKS they have ㅤㅤㅤㅤ very important informationㅤㅤ
 
 ### ㅤ ㅤㅤ github mainly for PONYTOWN.  ㅤㅤㅤㅤ ㅤㅤㅤOfftab a lot, freq disconnect/slowㅤㅤㅤㅤ responses.
 
