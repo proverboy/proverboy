@@ -12,7 +12,7 @@
 
 ### ㅤ ㅤㅤ github mainly for PONYTOWN.  ㅤㅤㅤㅤ ㅤㅤOfftab a lot, freq disconnect/slowㅤㅤㅤ responses.
 
-### ㅤㅤㅤi hang out with my FRIENDS a lot. ㅤㅤㅤㅤㅤㅤㅤㅤAlmost always around ㅤㅤㅤㅤㅤㅤ@spirituallyviolet and or @watcherbittes
+### ㅤㅤㅤㅤi hang out with my FRIENDS  ㅤㅤㅤㅤㅤㅤㅤ a lot. Almost always around ㅤㅤㅤㅤㅤ@spirituallyviolet and or @watcherbittes
 
 
 
