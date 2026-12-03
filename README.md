@@ -6,7 +6,7 @@
 
 <div align="center">
   
-### ㅤㅤㅤATTICUS OR ANY NAME I USE. ㅤ ㅤ ㅤ ㅤㅤㅤ ㅤ i seriously do not care which ㅤ ㅤㅤㅤ ㅤone you use for me okayㅤㅤ
+### ㅤㅤㅤATTICUS OR ANY NAME I USE. ㅤ ㅤ ㅤ ㅤㅤ ㅤ i seriously do not care which ㅤ ㅤㅤㅤ ㅤone you use for me okayㅤㅤ
  
 ### ㅤ  ㅤ ㅤ  ㅤlook at my LINKS they haveㅤㅤㅤㅤ very important information
 
