@@ -31,6 +31,6 @@
 ### " Dont worry about it, youre doing great! "
 
 
-<img width="320" height="230" src="https://github.com/user-attachments/assets/655b4014-3cc9-4267-9060-59d3248f8df1" />
+<img width="320" height="210" src="https://github.com/user-attachments/assets/655b4014-3cc9-4267-9060-59d3248f8df1" />
 
 <img width="900" height="30" alt="image" src="https://github.com/user-attachments/assets/cf149706-e4a3-4a58-ad3e-d49f02e69f02" />
